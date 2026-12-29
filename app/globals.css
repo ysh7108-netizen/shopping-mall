@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-kr), 'Apple SD Gothic Neo', sans-serif;
+  --font-serif: var(--font-noto-serif-kr), serif;
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  /* stone */
+  --background: #f3f2ee;
+  /* moss ink */
+  --foreground: #23271f;
+  --card: #f3f2ee;
+  --card-foreground: #23271f;
+  --popover: #f3f2ee;
+  --popover-foreground: #23271f;
+  /* olive moss */
+  --primary: #4f5a43;
+  --primary-foreground: #f3f2ee;
+  --secondary: #e4e3dc;
+  --secondary-foreground: #23271f;
+  --muted: #e4e3dc;
+  --muted-foreground: #5f645a;
+  /* dusty rose */
+  --accent: #d8b4ae;
+  --accent-foreground: #23271f;
+  --destructive: #a14a3c;
+  --border: #d6d5cd;
+  --input: #d6d5cd;
+  --ring: #4f5a43;
+  --radius: 0.375rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
